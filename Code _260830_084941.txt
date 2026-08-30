@@ -1,0 +1,100 @@
+1. /cyberpunk — Cyberpunk world
+2. /portrait — Professional portrait
+3. /underwater — Underwater scene
+4. /pencilsketch — Pencil drawing
+5. /goldenhour — Golden hour lighting
+6. /lowpoly — Low-poly 3D
+7. /wildlife — Wildlife photography
+8. /logo — Logo concepts
+9. /nebula — Nebula artwork
+10. /cinematicphoto — Movie-like photograph
+11. /interior — Interior design visualization
+12. /anime — Anime artwork
+13. /telephoto — Telephoto compression
+14. /productphoto — Professional product photography
+15. /forest — Forest landscape
+16. /rimlight — Rim lighting
+17. /voxel — Voxel art
+18. /fashion — Fashion photography style
+19. /steampunk — Steampunk theme
+20. /macrophoto — Macro photography
+21. /oilpainting — Oil painting style
+22. /droneview — Drone aerial shot
+23. /blackandwhite — Monochrome style
+24. /mascot — Mascot character
+25. /space — Outer space visuals
+26. /bokeh — Soft blurred background
+27. /comicbook — Comic book art
+28. /luxury — Luxury aesthetic
+29. /sunrise — Sunrise atmosphere
+30. /pixelart — Pixel art
+31. /architecturephoto — Architectural photography
+32. /hyperrealistic — Extreme realism
+33. /postapocalyptic — Post-apocalyptic world
+34. /watercolor — Watercolor illustration
+35. /fisheye — Fisheye lens effect
+36. /brandingmockup — Brand identity preview
+37. /ocean — Ocean landscape
+38. /headshot — Corporate headshot
+39. /dramaticlighting — Strong dramatic light
+40. /3drender — Photorealistic 3D render
+41. /desert — Desert environment
+42. /fujifilm — Fujifilm color palette
+43. /characterdesign — Original character
+44. /nightmode — Night photography
+45. /scifi — Science-fiction style
+46. /inkdrawing — Ink illustration
+47. /topdown — Top-down composition
+48. /advertising — Advertising visual
+49. /ghibli — Studio Ghibli-inspired style
+50. /streetphoto — Street photography
+51. /volumetriclight — God rays and volumetric lighting
+52. /planet — Planetary illustration
+53. /acrylic — Acrylic painting
+54. /lowangle — Low-angle perspective
+55. /packaging — Packaging mockup
+56. /mountains — Mountain scenery
+57. /editorial — Magazine editorial look
+58. /filmgrain — Vintage film grain
+59. /conceptart — Concept art
+60. /360drone — 360° aerial concept
+61. /manga — Manga style
+62. /sunset — Sunset lighting
+63. /cityscape — Urban skyline
+64. /clayrender — Clay render
+65. /lifestyle — Lifestyle photography
+66. /moody — Dark cinematic mood
+67. /octanerender — Octane-style render look
+68. /iconset — Custom icon set
+69. /wideangle — Wide-angle lens look
+70. /retro — Retro design style
+71. /unrealengine — Unreal Engine cinematic look
+72. /travelphoto — Travel photography
+73. /silhouette — Silhouette composition
+74. /mattepainting — Matte painting style
+75. /bluehour — Blue hour lighting
+76. /blender — Blender 3D visualization
+77. /environmentart — Environment concept art
+78. /highangle — High-angle perspective
+79. /polaroid — Polaroid instant photo style
+80. /dieselpunk — Dieselpunk aesthetic
+81. /billboard — Billboard mockup
+82. /crosshatching — Cross-hatching style
+83. /kodak — Kodak film aesthetic
+84. /solarpunk — Solarpunk future
+85. /depthoffield — Shallow depth of field
+86. /digitalpainting — Digital art
+87. /80s — 1980s aesthetic
+88. /minimalinterior — Minimal interior concept
+89. /backlit — Backlit subject
+90. /photorealistic — Ultra-realistic image style
+91. /90s — 1990s aesthetic
+92. /posterdesign — Poster concept
+93. /vintage — Vintage aesthetic
+94. /pixar — 3D animated family-film look
+95. /neon — Neon lighting
+96. /galaxy — Galaxy visualization
+97. /midjourneystyle — Prompt styled for Midjourney-like aesthetics
+98. /imageprompt — Convert an idea into a detailed AI image prompt
+99. /fantasy — Fantasy artwork
+100. /wideangle — Wide-angle lens look.
